@@ -1,0 +1,82 @@
+# ════════════════════════════════════════════════════════════
+#  M&R BUSINESS SOLUTIONS — netlify.toml
+#  Security headers + caching rules for mrbissolution.com
+# ════════════════════════════════════════════════════════════
+
+[build]
+  publish = "."
+
+# ── Default security headers (applied to every page) ──
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=()"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://script.google.com; form-action 'self' https://script.google.com; frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+
+# ── Long-term cache for static assets that only change on rebuild ──
+[[headers]]
+  for = "/*.css"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.png"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.jpg"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.ico"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/site.webmanifest"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+# ── HTML pages: always re-validate so visitors get the latest content ──
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# ── Pretty URLs: let /tally and /portfolio/xxx resolve without .html ──
+[[redirects]]
+  from = "/tally"
+  to = "/portfolio/tally.html"
+  status = 200
+
+[[redirects]]
+  from = "/portfolio/:slug"
+  to = "/portfolio/:slug.html"
+  status = 200
+
+# ── Legacy URLs from the old structure — keep old links/bookmarks working ──
+[[redirects]]
+  from = "/tally-services.html"
+  to = "/portfolio/tally.html"
+  status = 301
+
+[[redirects]]
+  from = "/tally-services"
+  to = "/portfolio/tally.html"
+  status = 301
+
+[[redirects]]
+  from = "/projects/*"
+  to = "/portfolio/:splat"
+  status = 301

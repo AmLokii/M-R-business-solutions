@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M&R Business Solutions | Web Development &amp; Tally Services, Bengaluru</title>
+  <meta name="description" content="M&R Business Solutions – GST-registered web development &amp; Tally services company in Hennur, Bengaluru. Websites, e-commerce, mobile apps, Tally implementation, TSS &amp; custom Tally TDL development. WhatsApp: +91 84970 22162" />
+  <meta name="keywords" content="web development Bengaluru, Tally services Bengaluru, Tally implementation, Tally customization, TSS renewal, Tally TDL development, GST software, website design Hennur, Flutter app development, M&R Business Solutions" />
+  <meta name="author" content="M&R Business Solutions" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://mrbissolution.com/" />
+
+  <!-- Open Graph / Facebook / WhatsApp preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mrbissolution.com/" />
+  <meta property="og:site_name" content="M&R Business Solutions" />
+  <meta property="og:title" content="M&R Business Solutions | Web Development &amp; Tally Services, Bengaluru" />
+  <meta property="og:description" content="GST-registered web development &amp; Tally services company in Hennur, Bengaluru. Websites, e-commerce, mobile apps, Tally implementation, TSS &amp; custom TDL development." />
+  <meta property="og:image" content="https://mrbissolution.com/assets/images/og-image.jpg" />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="M&R Business Solutions | Web Development &amp; Tally Services, Bengaluru" />
+  <meta name="twitter:description" content="GST-registered web development &amp; Tally services company in Hennur, Bengaluru. Websites, mobile apps, e-commerce, Tally implementation &amp; customization." />
+  <meta name="twitter:image" content="https://mrbissolution.com/assets/images/og-image.jpg" />
+
+  <!-- Theme & Favicon -->
+  <meta name="theme-color" content="#060912" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Structured Data — LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "M&R Business Solutions",
+    "image": "https://mrbissolution.com/assets/images/og-image.jpg",
+    "url": "https://mrbissolution.com/",
+    "telephone": "+91-84970-22162",
+    "priceRange": "₹₹",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Hennur",
+      "addressLocality": "Bengaluru",
+      "addressRegion": "Karnataka",
+      "addressCountry": "IN"
+    },
+    "areaServed": "IN",
+    "sameAs": [
+      "https://wa.me/918497022162"
+    ],
+    "makesOffer": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web Development" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "E-Commerce Development" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flutter Mobile App Development" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tally Implementation & Customization" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tally Software Services (TSS)" } }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <div class="mesh-bg" aria-hidden="true">
+    <canvas id="circuitCanvas"></canvas>
+    <div class="beam beam-1"></div>
+    <div class="beam beam-2"></div>
+
+  </div>
+
+  <!-- ══════════ NAV ══════════ -->
+  <header class="nav-wrap" id="navbar">
+    <nav class="nav-pill" role="navigation" aria-label="Main navigation">
+      <a href="#home" class="nav-logo" data-nav><img src="assets/images/logo.png" alt="M&R Business Solutions" class="nav-logo-mark" width="34" height="34" /><em>M&amp;R</em> Business Solutions</a>
+      <ul class="nav-links" role="list">
+        <li><a href="#home"      class="nav-link" data-nav>Home</a></li>
+        <li><a href="#services"  class="nav-link" data-nav>Services</a></li>
+        <li><a href="portfolio/tally.html" class="nav-link" data-nav-external="true">Tally</a></li>
+        <li><a href="#portfolio" class="nav-link" data-nav>Portfolio</a></li>
+        <li><a href="#about"     class="nav-link" data-nav>About</a></li>
+        <li><a href="#contact"   class="nav-link" data-nav>Contact Us</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta" data-nav>Get a Free Quote</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+  <div class="mob-drawer" id="mobDrawer" role="dialog" aria-label="Mobile menu">
+    <a href="#home"      class="mob-link" data-nav>🏠 Home</a>
+    <a href="#services"  class="mob-link" data-nav>💼 Services</a>
+    <a href="portfolio/tally.html" class="mob-link" data-nav-external="true">🧮 Tally Services</a>
+    <a href="#portfolio" class="mob-link" data-nav>🎨 Portfolio</a>
+    <a href="#about"     class="mob-link" data-nav>👤 About</a>
+    <a href="#contact"   class="mob-link" data-nav>📞 Contact Us</a>
+    <a href="https://wa.me/918497022162" class="mob-wa" target="_blank" rel="noopener">💬 WhatsApp Us</a>
+  </div>
+
+  <!-- ══════════ HERO ══════════ -->
+  <section id="home" class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <div class="hero-badge"><span class="badge-pulse"></span>GST Registered · Hennur, Bengaluru</div>
+        <h1 class="hero-h1">We Build<br><span class="grad-text"><span id="typewriter" class="tw"></span></span><br>That Win.</h1>
+        <p class="hero-sub">M&amp;R Business Solutions crafts high-performance websites and mobile apps for startups and small businesses — designed to convert visitors into real customers.</p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn-primary" data-nav>💬 Start Your Project</a>
+          <a href="#portfolio" class="btn-ghost" data-nav>See Our Work →</a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-chip"><span class="chip-check">✓</span> 5–7 Day Delivery</div>
+          <div class="trust-chip"><span class="chip-check">✓</span> Mobile-First</div>
+          <div class="trust-chip"><span class="chip-check">✓</span> GST Invoice</div>
+          <div class="trust-chip"><span class="chip-check">✓</span> Free Revisions</div>
+        </div>
+      </div>
+      <div class="cube-scene reveal" aria-hidden="true">
+        <div class="orbit-ring ring-1"><div class="orbit-dot dot-indigo"></div></div>
+        <div class="orbit-ring ring-2"><div class="orbit-dot dot-pink"></div></div>
+        <div class="orbit-ring ring-3"><div class="orbit-dot dot-green"></div></div>
+        <div class="cube-glow"></div>
+        <div class="cube" id="cube">
+          <div class="face face-front"><span class="face-icon">🌐</span><span class="face-label">Web Dev</span></div>
+          <div class="face face-back"><span class="face-icon">📱</span><span class="face-label">Mobile</span></div>
+          <div class="face face-left"><span class="face-icon">🛒</span><span class="face-label">E-Comm</span></div>
+          <div class="face face-right"><span class="face-icon">🚀</span><span class="face-label">Launch</span></div>
+          <div class="face face-top"><span class="face-icon">✨</span><span class="face-label">Design</span></div>
+          <div class="face face-bottom"><span class="face-icon">📊</span><span class="face-label">SEO</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ STATS ══════════ -->
+  <div class="stats-strip">
+    <div class="stats-grid">
+      <div class="stat-cell reveal"><span class="stat-num">5–7</span><span class="stat-lbl">Days Delivery</span></div>
+      <div class="stat-cell reveal delay-1"><span class="stat-num">100%</span><span class="stat-lbl">Custom Design</span></div>
+      <div class="stat-cell reveal delay-2"><span class="stat-num">GST ✓</span><span class="stat-lbl">Registered Biz</span></div>
+      <div class="stat-cell reveal delay-3"><span class="stat-num">24/7</span><span class="stat-lbl">WhatsApp Support</span></div>
+    </div>
+  </div>
+
+  <!-- ══════════ SERVICES ══════════ -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="sec-eye">What We Offer</span>
+        <h2 class="sec-h">Web Development Services</h2>
+        <p class="sec-p">From simple landing pages to complex web applications — clean, fast, and built to convert visitors into paying customers.</p>
+      </div>
+      <div class="services-grid">
+        <div class="svc-card reveal delay-1">
+          <div class="svc-ico">🌐</div><h3>Business Website</h3>
+          <p>A professional multi-page website that represents your brand, builds trust, and works for you around the clock.</p>
+          <div class="svc-tags"><span class="tag">Up to 7 Pages</span><span class="tag">Responsive</span><span class="tag">Contact Form</span><span class="tag">Google Maps</span><span class="tag">WhatsApp CTA</span><span class="tag">SEO Setup</span></div>
+          <a href="#contact" class="svc-arrow" data-nav>Get started →</a>
+        </div>
+        <div class="svc-card reveal delay-2">
+          <div class="svc-ico">🚀</div><h3>Landing Page</h3>
+          <p>One high-converting page built to turn ad traffic and social media visitors into real enquiries and sales leads.</p>
+          <div class="svc-tags"><span class="tag">Lead Capture Form</span><span class="tag">Fast Load &lt;2s</span><span class="tag">CTA Optimised</span><span class="tag">Google Analytics</span><span class="tag">Facebook Pixel</span></div>
+          <a href="#contact" class="svc-arrow" data-nav>Get started →</a>
+        </div>
+        <div class="svc-card reveal delay-3">
+          <div class="svc-ico">🛒</div><h3>E-Commerce Store</h3>
+          <p>A full-featured online store — product catalogue, secure payment gateway, and complete order management.</p>
+          <div class="svc-tags"><span class="tag">Razorpay / UPI</span><span class="tag">Product Catalogue</span><span class="tag">Order Dashboard</span><span class="tag">Inventory Mgmt</span><span class="tag">Mobile Checkout</span></div>
+          <a href="#contact" class="svc-arrow" data-nav>Get started →</a>
+        </div>
+        <div class="svc-card reveal delay-1">
+          <div class="svc-ico">✨</div><h3>Website Redesign</h3>
+          <p>Your existing website looks outdated or slow? We redesign it into a modern, fast, conversion-ready experience.</p>
+          <div class="svc-tags"><span class="tag">Modern UI / UX</span><span class="tag">Speed Boost</span><span class="tag">Mobile Responsive</span><span class="tag">SEO Improvement</span><span class="tag">Content Cleanup</span></div>
+          <a href="#contact" class="svc-arrow" data-nav>Get started →</a>
+        </div>
+        <div class="svc-card reveal delay-2">
+          <div class="svc-ico">📱</div><h3>Flutter Mobile App</h3>
+          <p>Cross-platform mobile apps for Android and iOS — one codebase, both platforms, built with Flutter and Firebase.</p>
+          <div class="svc-tags"><span class="tag">Android &amp; iOS</span><span class="tag">Firebase Backend</span><span class="tag">Google Maps</span><span class="tag">Push Notifications</span><span class="tag">Payment Gateway</span></div>
+          <a href="#contact" class="svc-arrow" data-nav>Get started →</a>
+        </div>
+        <div class="svc-card reveal delay-3">
+          <div class="svc-ico">⚡</div><h3>Web Application</h3>
+          <p>Custom web apps — booking systems, admin dashboards, customer portals, and internal tools built for scale.</p>
+          <div class="svc-tags"><span class="tag">User Login / Auth</span><span class="tag">Database Driven</span><span class="tag">Admin Panel</span><span class="tag">API Integration</span><span class="tag">Real-Time Data</span></div>
+          <a href="#contact" class="svc-arrow" data-nav>Get started →</a>
+        </div>
+        <div class="svc-card reveal delay-1">
+          <div class="svc-ico">🎨</div><h3>UI / UX Design</h3>
+          <p>Beautiful, user-friendly designs before development — wireframes, Figma mockups, and prototypes your users will love.</p>
+          <div class="svc-tags"><span class="tag">Wireframes</span><span class="tag">Figma Mockups</span><span class="tag">Prototypes</span><span class="tag">Brand Identity</span><span class="tag">Color &amp; Typography</span></div>
+          <a href="#contact" class="svc-arrow" data-nav>Get started →</a>
+        </div>
+        <div class="svc-card reveal delay-2">
+          <div class="svc-ico">📈</div><h3>SEO &amp; Performance</h3>
+          <p>Get your website ranking higher on Google and loading faster — more visibility, more customers, more revenue.</p>
+          <div class="svc-tags"><span class="tag">On-Page SEO</span><span class="tag">Search Console</span><span class="tag">Core Web Vitals</span><span class="tag">Image Optimisation</span><span class="tag">Schema Markup</span></div>
+          <a href="#contact" class="svc-arrow" data-nav>Get started →</a>
+        </div>
+        <div class="svc-card reveal delay-3">
+          <div class="svc-ico">🔧</div><h3>Website Maintenance</h3>
+          <p>Keep your website secure, updated, and running smoothly with monthly maintenance plans for total peace of mind.</p>
+          <div class="svc-tags"><span class="tag">Content Updates</span><span class="tag">Bug Fixes</span><span class="tag">Security Patches</span><span class="tag">Uptime Monitoring</span><span class="tag">Monthly Reports</span></div>
+          <a href="#contact" class="svc-arrow" data-nav>Get started →</a>
+        </div>
+        <div class="svc-card reveal delay-1">
+          <div class="svc-ico">🔗</div><h3>API &amp; Third-Party Integration</h3>
+          <p>Connect your website to payment gateways, CRMs, WhatsApp, Google Sheets, maps, and any external service.</p>
+          <div class="svc-tags"><span class="tag">Razorpay / Stripe</span><span class="tag">Google Sheets API</span><span class="tag">WhatsApp API</span><span class="tag">Maps API</span><span class="tag">CRM Integration</span></div>
+          <a href="#contact" class="svc-arrow" data-nav>Get started →</a>
+        </div>
+        <div class="svc-card reveal delay-2">
+          <div class="svc-ico">🏪</div><h3>Restaurant &amp; Food Ordering</h3>
+          <p>Online menu, table booking, and food ordering websites for restaurants, cloud kitchens, and food businesses.</p>
+          <div class="svc-tags"><span class="tag">Online Menu</span><span class="tag">Table Booking</span><span class="tag">Online Orders</span><span class="tag">UPI Payments</span><span class="tag">WhatsApp Orders</span></div>
+          <a href="#contact" class="svc-arrow" data-nav>Get started →</a>
+        </div>
+        <div class="svc-card reveal delay-3">
+          <div class="svc-ico">🏥</div><h3>Clinic &amp; Service Business</h3>
+          <p>Professional websites for clinics, salons, gyms, coaching centres, and service businesses with appointment booking.</p>
+          <div class="svc-tags"><span class="tag">Appointment Booking</span><span class="tag">Service Listing</span><span class="tag">Staff Profiles</span><span class="tag">Review Section</span><span class="tag">Google My Business</span></div>
+          <a href="#contact" class="svc-arrow" data-nav>Get started →</a>
+        </div>
+      </div>
+
+      <!-- Tally cross-promo banner -->
+      <a href="portfolio/tally.html" class="tally-promo-banner reveal" data-nav-external="true">
+        <div class="tpb-icon">🧮</div>
+        <div class="tpb-text">
+          <h3>Looking for Tally Implementation, Customization &amp; TSS Renewal?</h3>
+          <p>We're also a certified Tally services partner — TallyPrime setup, GST/e-Invoicing configuration, custom TDL development, AMC support, and Tally Software Service (TSS) renewals.</p>
+        </div>
+        <div class="tpb-cta">Explore Tally Services →</div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ══════════ TECH STACK ══════════ -->
+  <section id="techstack" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="sec-eye">Our Technology</span>
+        <h2 class="sec-h">Built With the Right Tools</h2>
+        <p class="sec-p">We choose modern, proven technologies that deliver fast, scalable, and maintainable results for your business.</p>
+      </div>
+      <div class="tech-categories">
+
+        <div class="tech-cat reveal delay-1">
+          <div class="tech-cat-head">
+            <span class="tech-cat-ico">🖥️</span>
+            <h4>Frontend</h4>
+          </div>
+          <div class="tech-items">
+            <div class="tech-item"><span class="tech-logo t-html"></span><span>HTML5</span></div>
+            <div class="tech-item"><span class="tech-logo t-css"></span><span>CSS3</span></div>
+            <div class="tech-item"><span class="tech-logo t-js"></span><span>JavaScript</span></div>
+            <div class="tech-item"><span class="tech-logo t-react"></span><span>React.js</span></div>
+            <div class="tech-item"><span class="tech-logo t-tailwind"></span><span>Tailwind CSS</span></div>
+            <div class="tech-item"><span class="tech-logo t-figma"></span><span>Figma</span></div>
+          </div>
+        </div>
+
+        <div class="tech-cat reveal delay-2">
+          <div class="tech-cat-head">
+            <span class="tech-cat-ico">⚙️</span>
+            <h4>Backend</h4>
+          </div>
+          <div class="tech-items">
+            <div class="tech-item"><span class="tech-logo t-node"></span><span>Node.js</span></div>
+            <div class="tech-item"><span class="tech-logo t-express"></span><span>Express.js</span></div>
+            <div class="tech-item"><span class="tech-logo t-php"></span><span>PHP</span></div>
+            <div class="tech-item"><span class="tech-logo t-python"></span><span>Python</span></div>
+            <div class="tech-item"><span class="tech-logo t-firebase"></span><span>Firebase</span></div>
+            <div class="tech-item"><span class="tech-logo t-rest"></span><span>REST APIs</span></div>
+          </div>
+        </div>
+
+        <div class="tech-cat reveal delay-3">
+          <div class="tech-cat-head">
+            <span class="tech-cat-ico">🗄️</span>
+            <h4>Database &amp; Cloud</h4>
+          </div>
+          <div class="tech-items">
+            <div class="tech-item"><span class="tech-logo t-mongo"></span><span>MongoDB</span></div>
+            <div class="tech-item"><span class="tech-logo t-mysql"></span><span>MySQL</span></div>
+            <div class="tech-item"><span class="tech-logo t-firebase"></span><span>Firestore</span></div>
+            <div class="tech-item"><span class="tech-logo t-aws"></span><span>AWS S3</span></div>
+            <div class="tech-item"><span class="tech-logo t-cpanel"></span><span>cPanel</span></div>
+            <div class="tech-item"><span class="tech-logo t-git"></span><span>Git / GitHub</span></div>
+          </div>
+        </div>
+
+        <div class="tech-cat reveal delay-1">
+          <div class="tech-cat-head">
+            <span class="tech-cat-ico">📱</span>
+            <h4>Mobile &amp; Integrations</h4>
+          </div>
+          <div class="tech-items">
+            <div class="tech-item"><span class="tech-logo t-flutter"></span><span>Flutter</span></div>
+            <div class="tech-item"><span class="tech-logo t-dart"></span><span>Dart</span></div>
+            <div class="tech-item"><span class="tech-logo t-razorpay"></span><span>Razorpay</span></div>
+            <div class="tech-item"><span class="tech-logo t-maps"></span><span>Google Maps</span></div>
+            <div class="tech-item"><span class="tech-logo t-wa"></span><span>WhatsApp API</span></div>
+            <div class="tech-item"><span class="tech-logo t-sheets"></span><span>Google Sheets</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ PORTFOLIO ══════════ -->
+  <section id="portfolio" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="sec-eye">Our Work</span>
+        <h2 class="sec-h">Projects We've Built</h2>
+        <p class="sec-p">Real projects, real results — here's a look at some of the work we've delivered for businesses like yours.</p>
+      </div>
+
+      <!-- Filter tabs -->
+      <div class="port-filters reveal">
+        <button class="pf-btn active" data-filter="all">All Projects</button>
+        <button class="pf-btn" data-filter="website">Websites</button>
+        <button class="pf-btn" data-filter="ecommerce">E-Commerce</button>
+        <button class="pf-btn" data-filter="app">Mobile Apps</button>
+        <button class="pf-btn" data-filter="webapp">Web Apps</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid">
+
+        <!-- PROJECT 1 — Restaurant Website -->
+        <a href="portfolio/restaurant-website.html" class="port-card reveal delay-1" data-cat="website" data-nav-external="true">
+          <div class="port-screen">
+            <!-- Detailed restaurant mockup -->
+            <div class="pm-device">
+              <div class="pm-topbar">
+                <div class="pm-dots"><span class="pd-r"></span><span class="pd-y"></span><span class="pd-g"></span></div>
+                <div class="pm-url">spicegarden.in</div>
+              </div>
+              <div class="pm-body">
+                <div class="pm-nav-strip"><div class="pn-logo"></div><div class="pn-links"><span></span><span></span><span></span><span></span></div><div class="pn-cta"></div></div>
+                <div class="pm-hero-banner pm-restaurant">
+                  <div class="phr-text"><div class="phr-h1"></div><div class="phr-h2"></div><div class="phr-btns"><span></span><span></span></div></div>
+                  <div class="phr-img"></div>
+                </div>
+                <div class="pm-section-label">Popular Dishes</div>
+                <div class="pm-food-cards">
+                  <div class="pfc"><div class="pfc-img pfc-img1"></div><div class="pfc-name"></div><div class="pfc-price"></div></div>
+                  <div class="pfc"><div class="pfc-img pfc-img2"></div><div class="pfc-name"></div><div class="pfc-price"></div></div>
+                  <div class="pfc"><div class="pfc-img pfc-img3"></div><div class="pfc-name"></div><div class="pfc-price"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="port-info">
+            <div class="port-info-top">
+              <span class="port-tag pt-green">Business Website</span>
+              <span class="port-year">2024</span>
+            </div>
+            <h4>Spice Garden Restaurant</h4>
+            <p>Full restaurant website with online menu, table booking form, gallery, and WhatsApp ordering integration.</p>
+            <div class="port-stack">
+              <span class="ps-badge">HTML / CSS / JS</span>
+              <span class="ps-badge">WhatsApp API</span>
+              <span class="ps-badge">Google Maps</span>
+            </div>
+            <div class="port-results">
+              <div class="pr-item"><span class="pr-num">3×</span><span class="pr-lbl">More Enquiries</span></div>
+              <div class="pr-item"><span class="pr-num">1.4s</span><span class="pr-lbl">Load Time</span></div>
+              <div class="pr-item"><span class="pr-num">5pg</span><span class="pr-lbl">Pages</span></div>
+            </div>
+            <span class="port-cta">View Case Study →</span>
+          </div>
+        </a>
+
+        <!-- PROJECT 2 — E-Commerce Store -->
+        <a href="portfolio/ecommerce-store.html" class="port-card reveal delay-2" data-cat="ecommerce" data-nav-external="true">
+          <div class="port-screen">
+            <div class="pm-device">
+              <div class="pm-topbar">
+                <div class="pm-dots"><span class="pd-r"></span><span class="pd-y"></span><span class="pd-g"></span></div>
+                <div class="pm-url">ethnicweaves.in</div>
+              </div>
+              <div class="pm-body">
+                <div class="pm-nav-strip pm-nav-dark"><div class="pn-logo"></div><div class="pn-links"><span></span><span></span><span></span></div><div class="pn-cart">🛒</div></div>
+                <div class="pm-ecom-hero">
+                  <div class="peh-badge">New Arrivals</div>
+                  <div class="peh-title"></div>
+                  <div class="peh-sub"></div>
+                  <div class="peh-btn"></div>
+                </div>
+                <div class="pm-section-label">Featured Products</div>
+                <div class="pm-product-grid">
+                  <div class="ppg-item"><div class="ppg-img ppg-img1"></div><div class="ppg-name"></div><div class="ppg-price-row"><span class="ppg-price"></span><span class="ppg-btn">+</span></div></div>
+                  <div class="ppg-item"><div class="ppg-img ppg-img2"></div><div class="ppg-name"></div><div class="ppg-price-row"><span class="ppg-price"></span><span class="ppg-btn">+</span></div></div>
+                  <div class="ppg-item"><div class="ppg-img ppg-img3"></div><div class="ppg-name"></div><div class="ppg-price-row"><span class="ppg-price"></span><span class="ppg-btn">+</span></div></div>
+                  <div class="ppg-item"><div class="ppg-img ppg-img4"></div><div class="ppg-name"></div><div class="ppg-price-row"><span class="ppg-price"></span><span class="ppg-btn">+</span></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="port-info">
+            <div class="port-info-top">
+              <span class="port-tag pt-pink">E-Commerce</span>
+              <span class="port-year">2024</span>
+            </div>
+            <h4>Ethnic Weaves – Saree Store</h4>
+            <p>Complete e-commerce store with 200+ products, Razorpay payments, admin dashboard, and automated order emails.</p>
+            <div class="port-stack">
+              <span class="ps-badge">React.js</span>
+              <span class="ps-badge">Node.js</span>
+              <span class="ps-badge">MongoDB</span>
+              <span class="ps-badge">Razorpay</span>
+            </div>
+            <div class="port-results">
+              <div class="pr-item"><span class="pr-num">200+</span><span class="pr-lbl">Products</span></div>
+              <div class="pr-item"><span class="pr-num">₹2L+</span><span class="pr-lbl">Monthly Orders</span></div>
+              <div class="pr-item"><span class="pr-num">98%</span><span class="pr-lbl">Uptime</span></div>
+            </div>
+            <span class="port-cta">View Case Study →</span>
+          </div>
+        </a>
+
+        <!-- PROJECT 3 — Flutter App -->
+        <a href="portfolio/flutter-app.html" class="port-card reveal delay-3" data-cat="app" data-nav-external="true">
+          <div class="port-screen">
+            <div class="pm-device">
+              <div class="pm-topbar">
+                <div class="pm-dots"><span class="pd-r"></span><span class="pd-y"></span><span class="pd-g"></span></div>
+                <div class="pm-url">QuickWash App</div>
+              </div>
+              <div class="pm-body pm-body-app">
+                <div class="pm-app-shell">
+                  <div class="app-header"><div class="app-logo-sm"></div><div class="app-title-sm"></div><div class="app-notif">🔔</div></div>
+                  <div class="app-banner">
+                    <div class="app-banner-txt"><div class="ab-h"></div><div class="ab-sub"></div></div>
+                    <div class="app-banner-ico">🧺</div>
+                  </div>
+                  <div class="app-services-row">
+                    <div class="asr-item"><div class="asr-ico">👔</div><div class="asr-lbl"></div></div>
+                    <div class="asr-item"><div class="asr-ico">👗</div><div class="asr-lbl"></div></div>
+                    <div class="asr-item"><div class="asr-ico">🛏️</div><div class="asr-lbl"></div></div>
+                    <div class="asr-item"><div class="asr-ico">👟</div><div class="asr-lbl"></div></div>
+                  </div>
+                  <div class="app-order-card"><div class="aoc-label">Active Order</div><div class="aoc-status"><span class="aoc-dot"></span><div class="aoc-progress"><div class="aoc-fill"></div></div></div><div class="aoc-info"></div></div>
+                  <div class="app-bottom-nav"><div class="abn-item abn-active">🏠</div><div class="abn-item">🧺</div><div class="abn-item">📦</div><div class="abn-item">👤</div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="port-info">
+            <div class="port-info-top">
+              <span class="port-tag pt-violet">Flutter App</span>
+              <span class="port-year">2024</span>
+            </div>
+            <h4>QuickWash – Laundry Platform</h4>
+            <p>Customer + vendor Flutter app with live order tracking, push notifications, subscription plans, and Razorpay integration.</p>
+            <div class="port-stack">
+              <span class="ps-badge">Flutter</span>
+              <span class="ps-badge">Firebase</span>
+              <span class="ps-badge">Razorpay</span>
+              <span class="ps-badge">Google Maps</span>
+            </div>
+            <div class="port-results">
+              <div class="pr-item"><span class="pr-num">2</span><span class="pr-lbl">Apps (iOS+Android)</span></div>
+              <div class="pr-item"><span class="pr-num">Live</span><span class="pr-lbl">GPS Tracking</span></div>
+              <div class="pr-item"><span class="pr-num">4.8★</span><span class="pr-lbl">User Rating</span></div>
+            </div>
+            <span class="port-cta">View Case Study →</span>
+          </div>
+        </a>
+
+        <!-- PROJECT 4 — Clinic Website -->
+        <a href="portfolio/clinic-website.html" class="port-card reveal delay-1" data-cat="website" data-nav-external="true">
+          <div class="port-screen">
+            <div class="pm-device">
+              <div class="pm-topbar">
+                <div class="pm-dots"><span class="pd-r"></span><span class="pd-y"></span><span class="pd-g"></span></div>
+                <div class="pm-url">drprakashclinic.com</div>
+              </div>
+              <div class="pm-body">
+                <div class="pm-nav-strip pm-nav-teal"><div class="pn-logo pn-logo-teal"></div><div class="pn-links"><span></span><span></span><span></span><span></span></div><div class="pn-cta pn-cta-teal"></div></div>
+                <div class="pm-clinic-hero">
+                  <div class="pch-left">
+                    <div class="pch-badge">25+ Years Experience</div>
+                    <div class="pch-h1"></div>
+                    <div class="pch-h2"></div>
+                    <div class="pch-book-btn"></div>
+                  </div>
+                  <div class="pch-right">
+                    <div class="pch-doctor-card">
+                      <div class="pdc-avatar"></div>
+                      <div class="pdc-name"></div>
+                      <div class="pdc-spec"></div>
+                      <div class="pdc-rating">★★★★★</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="pm-services-strip">
+                  <div class="pss-item"><span>🩺</span><div></div></div>
+                  <div class="pss-item"><span>💊</span><div></div></div>
+                  <div class="pss-item"><span>🩻</span><div></div></div>
+                  <div class="pss-item"><span>🏥</span><div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="port-info">
+            <div class="port-info-top">
+              <span class="port-tag pt-teal">Clinic Website</span>
+              <span class="port-year">2025</span>
+            </div>
+            <h4>Dr. Prakash – General Physician</h4>
+            <p>Professional clinic website with online appointment booking, doctor profile, patient testimonials, and Google Maps directions.</p>
+            <div class="port-stack">
+              <span class="ps-badge">HTML / CSS / JS</span>
+              <span class="ps-badge">Google Calendar API</span>
+              <span class="ps-badge">WhatsApp Booking</span>
+            </div>
+            <div class="port-results">
+              <div class="pr-item"><span class="pr-num">60%</span><span class="pr-lbl">More Bookings</span></div>
+              <div class="pr-item"><span class="pr-num">Top 3</span><span class="pr-lbl">Google Rank</span></div>
+              <div class="pr-item"><span class="pr-num">1.2s</span><span class="pr-lbl">Load Time</span></div>
+            </div>
+            <span class="port-cta">View Case Study →</span>
+          </div>
+        </a>
+
+        <!-- PROJECT 5 — Coaching Landing Page -->
+        <a href="portfolio/landing-page.html" class="port-card reveal delay-2" data-cat="website" data-nav-external="true">
+          <div class="port-screen">
+            <div class="pm-device">
+              <div class="pm-topbar">
+                <div class="pm-dots"><span class="pd-r"></span><span class="pd-y"></span><span class="pd-g"></span></div>
+                <div class="pm-url">elitecoach.in</div>
+              </div>
+              <div class="pm-body">
+                <div class="pm-nav-strip pm-nav-dark"><div class="pn-logo"></div><div class="pn-links"><span></span><span></span></div><div class="pn-cta pn-cta-gold"></div></div>
+                <div class="pm-lp-hero">
+                  <div class="plh-eyebrow">🏆 #1 Ranked UPSC Coaching</div>
+                  <div class="plh-h1"></div>
+                  <div class="plh-h2"></div>
+                  <div class="plh-form-card">
+                    <div class="pfc-title">Free Demo Class</div>
+                    <div class="pfc-input"></div>
+                    <div class="pfc-input"></div>
+                    <div class="pfc-submit"></div>
+                  </div>
+                </div>
+                <div class="pm-trust-row">
+                  <div class="ptr-item"><span class="ptr-num">500+</span><span class="ptr-lbl">Selections</span></div>
+                  <div class="ptr-item"><span class="ptr-num">8 Yrs</span><span class="ptr-lbl">Experience</span></div>
+                  <div class="ptr-item"><span class="ptr-num">4.9★</span><span class="ptr-lbl">Rating</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="port-info">
+            <div class="port-info-top">
+              <span class="port-tag pt-gold">Landing Page</span>
+              <span class="port-year">2025</span>
+            </div>
+            <h4>Elite Coaching – UPSC Landing Page</h4>
+            <p>High-converting single-page lead generation site with integrated lead form, Google Analytics, and Facebook Pixel for ad campaigns.</p>
+            <div class="port-stack">
+              <span class="ps-badge">HTML / CSS / JS</span>
+              <span class="ps-badge">Google Analytics</span>
+              <span class="ps-badge">Facebook Pixel</span>
+              <span class="ps-badge">Google Sheets</span>
+            </div>
+            <div class="port-results">
+              <div class="pr-item"><span class="pr-num">4×</span><span class="pr-lbl">Lead Increase</span></div>
+              <div class="pr-item"><span class="pr-num">38%</span><span class="pr-lbl">Conversion Rate</span></div>
+              <div class="pr-item"><span class="pr-num">1.1s</span><span class="pr-lbl">Load Time</span></div>
+            </div>
+            <span class="port-cta">View Case Study →</span>
+          </div>
+        </a>
+
+        <!-- PROJECT 6 — Web App / Booking System -->
+        <a href="portfolio/webapp-booking.html" class="port-card reveal delay-3" data-cat="webapp" data-nav-external="true">
+          <div class="port-screen">
+            <div class="pm-device">
+              <div class="pm-topbar">
+                <div class="pm-dots"><span class="pd-r"></span><span class="pd-y"></span><span class="pd-g"></span></div>
+                <div class="pm-url">salonpro-admin.vercel.app</div>
+              </div>
+              <div class="pm-body">
+                <div class="pm-dashboard">
+                  <div class="pdb-sidebar">
+                    <div class="pdb-logo"></div>
+                    <div class="pdb-nav-items">
+                      <div class="pdb-ni pdb-ni-active">📊 Dashboard</div>
+                      <div class="pdb-ni">📅 Bookings</div>
+                      <div class="pdb-ni">👥 Clients</div>
+                      <div class="pdb-ni">💇 Services</div>
+                      <div class="pdb-ni">📈 Reports</div>
+                    </div>
+                  </div>
+                  <div class="pdb-main">
+                    <div class="pdb-header"><div class="pdb-page-title"></div><div class="pdb-header-actions"><div class="pdb-ha"></div><div class="pdb-ha pdb-ha-primary"></div></div></div>
+                    <div class="pdb-kpi-row">
+                      <div class="pdb-kpi"><div class="pdb-kpi-num">₹48,200</div><div class="pdb-kpi-lbl">Today's Revenue</div></div>
+                      <div class="pdb-kpi"><div class="pdb-kpi-num">24</div><div class="pdb-kpi-lbl">Bookings</div></div>
+                      <div class="pdb-kpi"><div class="pdb-kpi-num">18</div><div class="pdb-kpi-lbl">New Clients</div></div>
+                    </div>
+                    <div class="pdb-table">
+                      <div class="pdb-tr pdb-tr-head"><div></div><div></div><div></div><div></div></div>
+                      <div class="pdb-tr"><div></div><div class="pdb-status-badge"></div><div></div><div></div></div>
+                      <div class="pdb-tr"><div></div><div class="pdb-status-badge pdb-sb-done"></div><div></div><div></div></div>
+                      <div class="pdb-tr"><div></div><div class="pdb-status-badge pdb-sb-pend"></div><div></div><div></div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="port-info">
+            <div class="port-info-top">
+              <span class="port-tag pt-indigo">Web Application</span>
+              <span class="port-year">2025</span>
+            </div>
+            <h4>SalonPro – Booking &amp; Admin System</h4>
+            <p>Full-stack web app with customer booking portal, staff management dashboard, automated reminders, and revenue analytics.</p>
+            <div class="port-stack">
+              <span class="ps-badge">React.js</span>
+              <span class="ps-badge">Node.js</span>
+              <span class="ps-badge">MongoDB</span>
+              <span class="ps-badge">Firebase Auth</span>
+            </div>
+            <div class="port-results">
+              <div class="pr-item"><span class="pr-num">100%</span><span class="pr-lbl">Online Bookings</span></div>
+              <div class="pr-item"><span class="pr-num">0</span><span class="pr-lbl">No-Shows (SMS alerts)</span></div>
+              <div class="pr-item"><span class="pr-num">2 Apps</span><span class="pr-lbl">Admin + Client</span></div>
+            </div>
+            <span class="port-cta">View Case Study →</span>
+          </div>
+        </a>
+
+        <!-- PROJECT 7 — Tally Services -->
+        <a href="portfolio/tally.html" class="port-card reveal delay-1" data-cat="webapp" data-nav-external="true">
+          <div class="port-screen">
+            <div class="pm-device">
+              <div class="pm-topbar">
+                <div class="pm-dots"><span class="pd-r"></span><span class="pd-y"></span><span class="pd-g"></span></div>
+                <div class="pm-url">tally.mrbissolution.com</div>
+              </div>
+              <div class="pm-body">
+                <div class="pm-dashboard">
+                  <div class="pdb-sidebar">
+                    <div class="pdb-logo"></div>
+                    <div class="pdb-nav-items">
+                      <div class="pdb-ni pdb-ni-active">🧾 Invoices</div>
+                      <div class="pdb-ni">📦 Stock</div>
+                      <div class="pdb-ni">📊 GST Returns</div>
+                      <div class="pdb-ni">📒 Ledgers</div>
+                      <div class="pdb-ni">🔁 Sync</div>
+                    </div>
+                  </div>
+                  <div class="pdb-main">
+                    <div class="pdb-header"><div class="pdb-page-title"></div><div class="pdb-header-actions"><div class="pdb-ha"></div><div class="pdb-ha pdb-ha-primary"></div></div></div>
+                    <div class="pdb-kpi-row">
+                      <div class="pdb-kpi"><div class="pdb-kpi-num">₹12.4L</div><div class="pdb-kpi-lbl">Sales This Month</div></div>
+                      <div class="pdb-kpi"><div class="pdb-kpi-num">GSTR-1</div><div class="pdb-kpi-lbl">Filed On Time</div></div>
+                      <div class="pdb-kpi"><div class="pdb-kpi-num">0</div><div class="pdb-kpi-lbl">Stock Mismatches</div></div>
+                    </div>
+                    <div class="pdb-table">
+                      <div class="pdb-tr pdb-tr-head"><div></div><div></div><div></div><div></div></div>
+                      <div class="pdb-tr"><div></div><div class="pdb-status-badge pdb-sb-done"></div><div></div><div></div></div>
+                      <div class="pdb-tr"><div></div><div class="pdb-status-badge pdb-sb-done"></div><div></div><div></div></div>
+                      <div class="pdb-tr"><div></div><div class="pdb-status-badge pdb-sb-pend"></div><div></div><div></div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="port-info">
+            <div class="port-info-top">
+              <span class="port-tag pt-indigo">Tally Services</span>
+              <span class="port-year">2025</span>
+            </div>
+            <h4>TallyPrime Setup &amp; GST Filing</h4>
+            <p>End-to-end Tally implementation — GST-ready invoicing, stock tracking, multi-branch sync, and on-time return filing for a Bengaluru retail chain.</p>
+            <div class="port-stack">
+              <span class="ps-badge">TallyPrime</span>
+              <span class="ps-badge">TDL Customization</span>
+              <span class="ps-badge">GST Filing</span>
+            </div>
+            <div class="port-results">
+              <div class="pr-item"><span class="pr-num">100%</span><span class="pr-lbl">On-Time GST Filing</span></div>
+              <div class="pr-item"><span class="pr-num">3</span><span class="pr-lbl">Branches Synced</span></div>
+              <div class="pr-item"><span class="pr-num">0</span><span class="pr-lbl">Stock Mismatches</span></div>
+            </div>
+            <span class="port-cta">View Tally Services →</span>
+          </div>
+        </a>
+      </div><!-- /portfolio-grid -->
+
+      <!-- CTA banner -->
+      <div class="portfolio-cta-banner reveal">
+        <div class="pcb-left">
+          <h3>Have a project in mind?</h3>
+          <p>We'd love to build something great for your business. Let's talk.</p>
+        </div>
+        <a href="#contact" class="btn-primary" data-nav>💬 Get a Free Quote</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════ PROCESS ══════════ -->
+  <section id="process" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="sec-eye">How It Works</span>
+        <h2 class="sec-h">From Idea to Live in Days</h2>
+        <p class="sec-p">Transparent, step-by-step — you always know what's next and when to expect it.</p>
+      </div>
+      <div class="process-grid">
+        <div class="proc-card reveal delay-1"><div class="proc-num">1</div><h4>Discuss</h4><p>Share your goals via WhatsApp or a call. We listen, understand, and plan together.</p></div>
+        <div class="proc-arrow reveal" aria-hidden="true">→</div>
+        <div class="proc-card reveal delay-2"><div class="proc-num">2</div><h4>Design</h4><p>We create a layout and share it for your review. Free revisions until you love it.</p></div>
+        <div class="proc-arrow reveal" aria-hidden="true">→</div>
+        <div class="proc-card reveal delay-3"><div class="proc-num">3</div><h4>Develop</h4><p>Your site is built, tested on every device, and speed-optimised before delivery.</p></div>
+        <div class="proc-arrow reveal" aria-hidden="true">→</div>
+        <div class="proc-card reveal delay-1"><div class="proc-num">4</div><h4>Launch</h4><p>Deployed to your domain with full handover and ongoing WhatsApp support included.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ ABOUT ══════════ -->
+  <section id="about" class="section">
+    <div class="container about-grid">
+      <div class="about-visual reveal">
+        <div class="about-main-card">
+          <div class="amc-label">About Us</div>
+          <div class="amc-brand">
+            <img src="assets/images/logo.png" alt="M&R Business Solutions logo" class="amc-logo" width="44" height="44" />
+            <div class="amc-name">M&amp;R Business Solutions</div>
+          </div>
+          <div class="amc-sub">Web &amp; App Development · Bengaluru</div>
+          <div class="amc-chips">
+            <span class="chip">🧾 GST Registered</span>
+            <span class="chip">🏙️ Hennur, Bengaluru</span>
+            <span class="chip">📱 Flutter Apps</span>
+            <span class="chip">🌐 Web Dev</span>
+            <span class="chip">🎨 UI / UX Design</span>
+          </div>
+          <div class="amc-divider"></div>
+          <div class="amc-stats">
+            <div class="amc-stat"><span class="amc-num">12+</span><span class="amc-lbl">Services</span></div>
+            <div class="amc-stat"><span class="amc-num">5–7d</span><span class="amc-lbl">Delivery</span></div>
+            <div class="amc-stat"><span class="amc-num">24/7</span><span class="amc-lbl">Support</span></div>
+          </div>
+        </div>
+        <div class="float-card fc-1"><span>⚡</span><div><strong>Fast Delivery</strong><small>5–7 business days</small></div></div>
+        <div class="float-card fc-2"><span>🧾</span><div><strong>GST Invoice</strong><small>Transparent billing</small></div></div>
+      </div>
+      <div class="about-content reveal delay-2">
+        <span class="sec-eye">Who We Are</span>
+        <h2 class="sec-h">Bengaluru's Trusted Web &amp; App Partner</h2>
+        <p class="about-intro">We're a GST-registered startup based in Hennur, Bengaluru — helping small businesses and startups build a strong online presence without enterprise price tags. Founded by Lokesh, M&amp;R Business Solutions delivers quality web development, mobile apps, and digital solutions under one roof.</p>
+        <ul class="about-list">
+          <li class="about-item"><div class="ai-ico">⚡</div><div><h5>Fast Turnaround</h5><p>Delivered in 5–7 days with daily progress updates throughout your project.</p></div></li>
+          <li class="about-item"><div class="ai-ico">💬</div><div><h5>Direct Communication</h5><p>You talk directly with the developer — no middlemen, no delays, no confusion.</p></div></li>
+          <li class="about-item"><div class="ai-ico">📱</div><div><h5>Mobile-First Always</h5><p>Every website tested across all devices and screen sizes before delivery.</p></div></li>
+          <li class="about-item"><div class="ai-ico">🧾</div><div><h5>GST Invoice Provided</h5><p>Registered business with transparent GST billing on every project.</p></div></li>
+        </ul>
+        <a href="#contact" class="btn-primary" data-nav>Work With Us →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ CONTACT ══════════ -->
+  <section id="contact" class="section section-alt">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <span class="sec-eye">Contact Us</span>
+        <h2 class="sec-h">Let's Build Something Great</h2>
+        <p class="contact-intro">Ready to take your business online? Fill the form or reach out directly — we respond within a few hours.</p>
+        <div class="contact-items">
+          <a href="tel:+918497022162" class="contact-item"><div class="ci-ico">📞</div><div class="ci-text"><span class="ci-label">Call Us</span><span class="ci-val">+91 84970 22162</span></div></a>
+          <a href="https://wa.me/918497022162" target="_blank" rel="noopener" class="contact-item"><div class="ci-ico">💬</div><div class="ci-text"><span class="ci-label">WhatsApp</span><span class="ci-val">+91 84970 22162</span></div></a>
+          <div class="contact-item"><div class="ci-ico">📍</div><div class="ci-text"><span class="ci-label">Location</span><span class="ci-val">Hennur, Bengaluru, Karnataka</span></div></div>
+          <div class="contact-item"><div class="ci-ico">🌐</div><div class="ci-text"><span class="ci-label">Website</span><span class="ci-val">mrbissolution.com</span></div></div>
+        </div>
+        <a href="https://wa.me/918497022162?text=Hi%20Lokesh%2C%20I%20want%20to%20enquire%20about%20a%20website." class="wa-direct-btn" target="_blank" rel="noopener">💬 Chat on WhatsApp</a>
+      </div>
+      <div class="contact-form-wrap reveal delay-2">
+        <div class="contact-form-card">
+          <h3>Send an Enquiry</h3>
+          <p class="form-sub">We'll get back to you within a few hours.</p>
+          <div class="form-row">
+            <div class="form-group"><label for="f-name">Your Name <span class="req">*</span></label><input type="text" id="f-name" placeholder="Rahul Kumar" autocomplete="name" /></div>
+            <div class="form-group"><label for="f-phone">Phone Number <span class="req">*</span></label><input type="tel" id="f-phone" placeholder="+91 98765 43210" autocomplete="tel" /></div>
+          </div>
+          <div class="form-group"><label for="f-email">Email Address</label><input type="email" id="f-email" placeholder="rahul@example.com" autocomplete="email" /></div>
+          <div class="form-group">
+            <label for="f-service">Service Interested In</label>
+            <select id="f-service">
+              <option value="">— Select a service —</option>
+              <option>Business Website</option><option>Landing Page</option>
+              <option>E-Commerce Store</option><option>Website Redesign</option>
+              <option>Flutter Mobile App</option><option>Web Application</option>
+              <option>UI / UX Design</option><option>SEO &amp; Performance</option>
+              <option>Website Maintenance</option><option>API &amp; Third-Party Integration</option>
+              <option>Restaurant &amp; Food Ordering Website</option>
+              <option>Clinic &amp; Service Business Website</option><option>Other</option>
+            </select>
+          </div>
+          <!-- <div class="form-group">
+            <label for="f-budget">Approximate Budget</label>
+            <select id="f-budget">
+              <option value="">— Select budget range —</option>
+              <option>Under ₹5,000</option><option>₹5,000 – ₹15,000</option>
+              <option>₹15,000 – ₹30,000</option><option>₹30,000 – ₹50,000</option>
+              <option>Above ₹50,000</option>
+            </select>
+          </div> -->
+          <div class="form-group"><label for="f-message">Your Message</label><textarea id="f-message" rows="3" placeholder="Tell us about your project — business type, goals, any specific requirements..."></textarea></div>
+          <label class="wa-toggle" id="waToggle">
+            <input type="checkbox" id="wa-check" checked />
+            <span class="wa-toggle-body">
+              <span class="wa-toggle-icon">📲</span>
+              <span class="wa-toggle-text">Also send this enquiry via <strong>WhatsApp</strong> to Lokesh</span>
+            </span>
+          </label>
+          <button class="submit-btn" id="submitBtn"><span id="btn-label">📩 Send Enquiry</span></button>
+          <div class="form-toast" id="formToast" role="alert"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo"><em>M&amp;R</em> Business Solutions</div>
+        <p class="footer-tagline">Building the web, one business at a time.</p>
+      </div>
+      <div class="footer-links-col">
+        <h6>Quick Links</h6>
+        <a href="#home" data-nav>Home</a>
+        <a href="#services" data-nav>Services</a>
+        <a href="portfolio/tally.html" data-nav-external="true">Tally Services</a>
+        <a href="#portfolio" data-nav>Portfolio</a>
+        <a href="#about" data-nav>About</a>
+        <a href="#contact" data-nav>Contact Us</a>
+      </div>
+      <div class="footer-services-col">
+        <h6>Services</h6>
+        <a href="#services" data-nav>Business Website</a>
+        <a href="#services" data-nav>Landing Page</a>
+        <a href="#services" data-nav>E-Commerce Store</a>
+        <a href="#services" data-nav>Flutter Mobile App</a>
+        <a href="portfolio/tally.html" data-nav-external="true">Tally Implementation</a>
+        <a href="portfolio/tally.html" data-nav-external="true">TSS Renewal</a>
+      </div>
+      <div class="footer-contact-col">
+        <h6>Get In Touch</h6>
+        <a href="tel:+918497022162">📞 +91 84970 22162</a>
+        <a href="https://wa.me/918497022162" target="_blank" rel="noopener">💬 WhatsApp</a>
+        <span>📍 Hennur, Bengaluru</span>
+        <span>🌐 mrbissolution.com</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="footer-year">2026</span> M&amp;R Business Solutions · Hennur, Bengaluru · GST Registered · All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/918497022162?text=Hi%20Lokesh%2C%20I%20want%20to%20enquire." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <span class="wa-float-tip">Chat with us!</span>💬
+  </a>
+
+  <script src="assets/js/script.js" defer></script>
+</body>
+</html>
